@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Notes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f3f4;
+            padding: 10px;
+        }
+        .note-box {
+            background: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+        input, textarea, button {
+            width: 100%;
+            margin-top: 10px;
+            padding: 10px;
+            font-size: 16px;
+        }
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+        button {
+            background: #1a73e8;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #1558b0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="note-box">
+    <h3>New Note</h3>
+    <form method="POST" action="save_note.php">
+        <input type="text" name="title" placeholder="Title (optional)">
+        <textarea name="content" placeholder="Write your note here..." required></textarea>
+        <button type="submit">Save</button>
+    </form>
+</div>
+
+</body>
+</html>
+
